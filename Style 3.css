@@ -1,0 +1,43 @@
+header{
+    background: url(https://tse1.mm.bing.net/th/id/OIP.6f6WQLqawjKCz0zqOlx4zQHaFI?rs=1&pid=ImgDetMain&o=7&rm=3);
+    background-repeat: no-repeat;
+    background-size: 50px;
+    background-position:left;
+    color: white;
+}
+
+.espaciado{padding-left: 50px;}
+
+body{
+    background:url(https://static.vecteezy.com/system/resources/previews/020/927/471/original/toyota-logo-brand-car-symbol-with-name-white-design-japan-automobile-illustration-with-black-background-free-vector.jpg) ;
+    background-repeat: no-repeat;
+    background-size:cover;
+    color: white;
+ }
+
+ button:hover{
+    color: beige;
+ }
+
+ input:focus{
+    border:3px solid gray
+ }
+ p:first-child{
+    font-size: 1.2em;
+ }
+
+ p:last-child{
+    font-weight: bold;
+ }
+
+ div::before{
+    display: block;
+    width: 20px;
+    background-color: orange;
+ }
+ 
+.email::after{
+    color:red;
+    font-size: medium;
+    font-weight: normal;
+}
